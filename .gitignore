@@ -1,0 +1,40 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated runtime artifacts
+/logs/
+/charts/
+/reports/
+/snapshots/
+/tracking/
+/tmp/
+/graphify-out/
+/src/agents/logs/
+/src/graphify-out*/
+/tests/tmp_snapshot_cache*/
+*.log
+
+# Unrelated local document builders
+/build_g_brownian_html.py
+/build_g_brownian_lecture_doc.py
+/__init__.py
